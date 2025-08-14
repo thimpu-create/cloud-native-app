@@ -5,10 +5,7 @@ import { motion } from "framer-motion";
 
 export default function Navbar() {
   const links = [
-    { href: "/", label: "Home" },
     { href: "/login", label: "Login" },
-    { href: "/upload", label: "Upload" },
-    { href: "/gallery", label: "Gallery" },
   ];
 
   return (
